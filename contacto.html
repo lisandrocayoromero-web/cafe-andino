@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto · Café Andino</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="css/estilos.css" rel="stylesheet">
+</head>
+<body>
+<header class="sticky-top bg-white">
+  <nav class="navbar navbar-expand-lg navbar-light py-3">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center marca" href="index.html"><span class="logo-grano me-3"></span>CAFÉ ANDINO</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="menu">
+        <ul class="navbar-nav mx-auto align-items-lg-center">
+        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="procesos.html">Procesos</a></li>
+        <li class="nav-item"><a class="nav-link" href="productos.html">Productos</a></li>
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="contacto.html">Contacto</a></li>
+        </ul>
+        <button class="btn btn-dorado mt-3 mt-lg-0" data-bs-toggle="modal" data-bs-target="#modalCotizacion">Solicitar cotización</button>
+      </div>
+    </div>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero-foto hero-contacto text-white">
+  <div class="container position-relative py-5">
+    <div class="texto-hero">
+      <span class="etiqueta etiqueta-oscura">CONTACTO</span>
+      <h1 class="display-titulo mt-3">Solicita una cotización para tu próximo lote</h1>
+      <p class="mb-0 opacidad">Respondemos en menos de 24 horas hábiles con precios por volumen, muestras y fechas de despacho.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" class="py-5">
+  <div class="container py-4">
+    <div class="row g-5">
+      <div class="col-12 col-lg-7">
+        <div class="tarjeta p-4 p-md-5">
+          <h2 class="fw-bold h3 mb-4">Datos de contacto</h2>
+          <form class="needs-validation formulario" novalidate>
+            <div class="row g-3">
+            <div class="col-12 col-md-6">
+              <label class="form-label" for="nombre">Nombre completo</label>
+              <input type="text" class="form-control" id="nombre" placeholder="Ej. María Quispe" required>
+              <div class="invalid-feedback">Ingresa tu nombre.</div>
+            </div>
+            <div class="col-12 col-md-6">
+              <label class="form-label" for="empresa">Empresa</label>
+              <input type="text" class="form-control" id="empresa" placeholder="Nombre de tu empresa" required>
+              <div class="invalid-feedback">Ingresa el nombre de tu empresa.</div>
+            </div>
+            <div class="col-12 col-md-6">
+              <label class="form-label" for="correo">Correo electrónico</label>
+              <input type="email" class="form-control" id="correo" placeholder="nombre@empresa.pe" required>
+              <div class="invalid-feedback">Ingresa un correo válido.</div>
+            </div>
+            <div class="col-12 col-md-6">
+              <label class="form-label" for="telefono">Teléfono</label>
+              <input type="tel" class="form-control" id="telefono" placeholder="+51 9xx xxx xxx" required>
+              <div class="invalid-feedback">Ingresa un teléfono válido.</div>
+            </div>
+            <div class="col-12 col-md-6">
+              <label class="form-label" for="tipo">Tipo de cliente</label>
+              <select class="form-select" id="tipo" required>
+                <option value="">Productor / Exportador / Tostador</option>
+                <option>Productor</option>
+                <option>Exportador</option>
+                <option>Tostador</option>
+              </select>
+              <div class="invalid-feedback">Selecciona un tipo de cliente.</div>
+            </div>
+            <div class="col-12 col-md-6">
+              <label class="form-label" for="volumen">Volumen mensual estimado</label>
+              <input type="text" class="form-control" id="volumen" placeholder="Ej. 10 sacos de 60 kg">
+              <div class="invalid-feedback">Completa este campo.</div>
+            </div>
+            <div class="col-12">
+              <label class="form-label" for="mensaje">Mensaje</label>
+              <textarea class="form-control" id="mensaje" rows="4" placeholder="Cuéntanos qué café buscas, origen y perfil de taza" required minlength="10"></textarea>
+              <div class="invalid-feedback">Escribe al menos 10 caracteres.</div>
+            </div>
+            <div class="col-12">
+              <button type="submit" class="btn btn-dorado">Enviar solicitud</button>
+            </div>
+            </div>
+          </form>
+        </div>
+      </div>
+
+      <div class="col-12 col-lg-5">
+        <div class="tarjeta-oscura p-4 p-md-4 mb-4">
+          <h2 class="fw-bold h3 mb-3">Visítanos en Lima</h2>
+          <p class="texto-pie">Av. Industrial 1450, Ate, Lima — Perú (dirección de ejemplo)</p>
+          <p class="texto-dorado fw-semibold mb-2">+51 1 000 0000</p>
+          <p class="texto-dorado fw-semibold">ventas@cafeandino.pe</p>
+          <p class="texto-pie mb-0 small">Lun–Vie 7:00 – 17:00 · Sáb 8:00 – 12:00</p>
+        </div>
+        <div class="mapa">
+          <iframe title="Mapa de ubicación en Ate, Lima" loading="lazy"
+            src="https://www.openstreetmap.org/export/embed.html?bbox=-76.95%2C-12.06%2C-76.90%2C-12.03&amp;layer=mapnik"></iframe>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bg-crema py-5">
+  <div class="container py-4">
+    <span class="etiqueta etiqueta-blanca">PREGUNTAS FRECUENTES</span>
+    <h2 class="titulo-seccion mt-3 mb-4">Lo que nuestros clientes preguntan primero</h2>
+    <div class="row g-4"><div class="col-12 col-md-6 col-lg-4"><div class="tarjeta h-100 p-4 border-0"><h5 class="fw-bold">¿Cuál es el volumen mínimo de compra?</h5><p class="texto-gris mb-0">Trabajamos desde 10 sacos de 60 kg por lote, con cotización escalonada.</p></div></div><div class="col-12 col-md-6 col-lg-4"><div class="tarjeta h-100 p-4 border-0"><h5 class="fw-bold">¿Ofrecen muestras antes de comprar?</h5><p class="texto-gris mb-0">Sí, enviamos muestras de 250 g con ficha de taza para tu evaluación.</p></div></div><div class="col-12 col-md-6 col-lg-4"><div class="tarjeta h-100 p-4 border-0"><h5 class="fw-bold">¿Emiten documentación de exportación?</h5><p class="texto-gris mb-0">Sí, cada lote incluye certificado de origen, humedad y registro de trazabilidad.</p></div></div></div>
+  </div>
+</section>
+</main>
+
+<footer class="pie text-white pt-5">
+  <div class="container pt-3">
+    <div class="row g-4">
+      <div class="col-12 col-md-6 col-lg-3">
+        <h5 class="fw-bold mb-3">CAFÉ ANDINO</h5>
+        <p class="small texto-pie">Procesadora de café de origen peruano en Lima. Beneficio húmedo y seco, tostado y empaque para exportación.</p>
+      </div>
+      <div class="col-6 col-lg-3">
+        <h6 class="fw-semibold mb-3">Navegación</h6>
+        <ul class="list-unstyled small mb-0">
+          <li class="mb-2"><a href="index.html">Inicio</a></li>
+          <li class="mb-2"><a href="procesos.html">Procesos</a></li>
+          <li class="mb-2"><a href="productos.html">Productos</a></li>
+          <li class="mb-2"><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-3">
+        <h6 class="fw-semibold mb-3">Contacto</h6>
+        <ul class="list-unstyled small texto-pie mb-0">
+          <li class="mb-2">Av. Industrial 1450, Ate, Lima</li>
+          <li class="mb-2">+51 1 000 0000</li>
+          <li class="mb-2">ventas@cafeandino.pe</li>
+        </ul>
+      </div>
+      <div class="col-12 col-md-6 col-lg-3">
+        <h6 class="fw-semibold mb-3">Horario</h6>
+        <ul class="list-unstyled small texto-pie mb-0">
+          <li class="mb-2">Lun–Vie 7:00 – 17:00</li>
+          <li class="mb-2">Sáb 8:00 – 12:00</li>
+        </ul>
+      </div>
+    </div>
+    <hr class="linea-pie mt-4">
+    <p class="small texto-pie py-4 mb-0">© 2026 Café Andino · Prototipo de demostración</p>
+  </div>
+</footer>
+
+<div class="modal fade" id="modalCotizacion" tabindex="-1" aria-labelledby="tituloModal" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title fw-bold" id="tituloModal">Solicitar cotización o muestras</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <form class="needs-validation formulario" novalidate>
+        <div class="modal-body">
+          <div class="mb-3">
+            <label class="form-label" for="mNombre">Nombre completo</label>
+            <input type="text" class="form-control" id="mNombre" placeholder="Ej. María Quispe" required>
+            <div class="invalid-feedback">Ingresa tu nombre.</div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label" for="mCorreo">Correo electrónico</label>
+            <input type="email" class="form-control" id="mCorreo" placeholder="nombre@empresa.pe" required>
+            <div class="invalid-feedback">Ingresa un correo válido.</div>
+          </div>
+          <div class="mb-3">
+            <label class="form-label" for="mProducto">Producto de interés</label>
+            <select class="form-select" id="mProducto" required>
+              <option value="">Elige una opción</option>
+              <option>Café verde</option>
+              <option>Café tostado</option>
+              <option>Café molido</option>
+              <option>Orgánico / Especialidad</option>
+              <option>Muestras de 250 g</option>
+            </select>
+            <div class="invalid-feedback">Selecciona un producto.</div>
+          </div>
+          <p class="small texto-gris mb-0">También puedes escribir a ventas@cafeandino.pe o llamar al +51 1 000 0000.</p>
+        </div>
+        <div class="modal-footer border-0">
+          <button type="button" class="btn btn-outline-oscuro" data-bs-dismiss="modal">Cancelar</button>
+          <button type="submit" class="btn btn-dorado">Enviar solicitud</button>
+        </div>
+      </form>
+    </div>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
